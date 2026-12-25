@@ -12,13 +12,13 @@
 
 <section id="ru" lang="ru">
 <h1>Ясно как день — политика конфиденциальности</h1>
-<p class="date">Действует с 21 декабря 2026 года.</p>
+<p class="date">Действует с 21 декабря 2026 года, обновлено 26 декабря 2026 года.</p>
 
 <p>«Ясно как день» — приложение погоды для часов Garmin; на часах с русским языком оно называется «Ясно». Это личный проект его разработчика, а не официальное приложение Яндекса; прогноз приходит из Яндекс Погоды. Разработчик указан на странице приложения в магазине Connect IQ.</p>
 <p>Данные, о которых здесь написано, получает и обрабатывает разработчик, а не Garmin. Garmin за их обработку не отвечает, и его политика конфиденциальности к ним не относится.</p>
 
 <h2>Что отправляют часы</h2>
-<p>При каждом обновлении прогноза — когда вы открываете приложение и в фоне, с выбранной частотой, — часы отправляют на сервер приложения:</p>
+<p>При каждом обновлении прогноза — когда вы открываете приложение или обновляете погоду сами, а при включённом автообновлении и в фоне, с выбранной частотой, — часы отправляют на сервер приложения:</p>
 <ul>
 <li>выбранное место: центр клетки примерно 1 × 1 км, в которой лежит выбранный город или ваша точка GPS. Точные координаты GPS часы не отправляют;</li>
 <li>язык часов (русский или английский) и модель часов;</li>
@@ -35,7 +35,7 @@
 <li>Прогноз для клетки сервер держит в памяти, чтобы не спрашивать одно и то же снова. Этот запас не связан ни с адресами, ни с номерами установок.</li>
 <li>Интернет-адрес и номер установки нужны, чтобы ограничивать частоту запросов. Сервер держит их только в оперативной памяти, вместе со счётчиками запросов за час и за сутки и с клетками, о которых спрашивали за сутки. Номер установки хранится не сам, а в виде отпечатка с секретным ключом, который создаётся заново при каждом запуске сервера. На диск эти данные не пишутся; при перезапуске сервера они пропадают, а старые записи вытесняются новыми.</li>
 <li>Буквы поиска нужны только для ответа: список мест хранится на самом сервере, буквы никуда не передаются и нигде не записываются.</li>
-<li>В технический журнал сервер пишет итог каждого запроса — код ответа, размер, время получения частей прогноза — и короткую метку, которая меняется каждые сутки и при каждом перезапуске, а также сводки с числом запросов. Мест, интернет-адресов, букв поиска и номеров установки в журнале нет. Журнал занимает два файла по 4 МБ: новые записи вытесняют старые. Его копии входят в резервные копии сервера у разработчика.</li>
+<li>В технический журнал сервер пишет итоги запросов погоды — код ответа, размер, время получения частей прогноза — и короткую метку, которая меняется каждые сутки и при каждом перезапуске, а также сводки с числом запросов. Мест, интернет-адресов, букв поиска и номеров установки в журнале нет. Журнал занимает два файла по 4 МБ: новые записи вытесняют старые. Он входит в резервные копии сервера, которые хранит разработчик: ночные зашифрованы и хранятся до года (в снимках хранилища — дольше), сделанные вручную перед обновлением сервера — пока нужны для восстановления.</li>
 <li>Данные не продаются и никому не передаются, кроме центра клетки для Яндекс Погоды. Рекламы и сторонней аналитики в приложении нет.</li>
 </ul>
 
@@ -44,8 +44,10 @@
 
 <h2>Ваш выбор</h2>
 <ul>
-<li>GPS включается, только когда место выбирается по GPS. Вместо этого можно выбрать город из списка или найти его по названию.</li>
-<li>Перед первым поиском по GPS приложение предупреждает, что место уйдёт на сервер погоды с точностью около километра.</li>
+<li>GPS включается, когда вы выбираете «Моя точка», а пока она выбрана — ещё и при каждом обновлении вручную, чтобы уточнить точку. Когда вы открываете приложение и в фоне, GPS не включается: часы берут последнюю найденную точку. Вместо GPS можно выбрать город из списка или найти его по названию.</li>
+<li>Перед первым поиском по GPS, а с версии 1.1.1 и перед первым поиском города, часы говорят, что уйдёт на сервер погоды. Можно отказаться: без вашего согласия часы этого не отправят.</li>
+<li>Отправку в фоне можно выключить: меню → «Автообновление» → «Выкл.» (с версии 1.1.2). Тогда часы обращаются к серверу, только пока приложение открыто.</li>
+<li>Точку GPS можно стереть с часов (с версии 1.1.2): выберите город, затем меню → «Место» → «Удалить мою точку», на некоторых часах «Удалить точку». Сам по себе выбор города точку не стирает.</li>
 <li>Удаление приложения стирает его данные на часах; при новой установке будет новый номер.</li>
 <li>У приложения нет аккаунтов, а в журнале нет ни мест, ни адресов, ни номеров, поэтому сервер не может найти данные конкретного человека. Кроме записей в памяти, которые пропадают при перезапуске, их там нет.</li>
 </ul>
@@ -54,18 +56,18 @@
 <p>Если приложение начнёт обрабатывать данные иначе, этот текст изменится до выхода такой версии, а дата вверху покажет когда. Адрес страницы останется прежним.</p>
 
 <h2>Связь</h2>
-<p>Вопросы о данных — по адресу почты, указанному на странице приложения в магазине Connect IQ.</p>
+<p>Вопросы о данных — по адресу почты, указанному на <a href="https://apps.garmin.com/apps/09d28eba-93ad-40e0-8a2e-5febb6b93b81">странице приложения</a> в магазине Connect IQ.</p>
 </section>
 
 <section id="en" lang="en">
 <h1>Clear as Day — Privacy Policy</h1>
-<p class="date">Effective December 21, 2026.</p>
+<p class="date">Effective December 21, 2026; updated December 26, 2026.</p>
 
 <p>Clear as Day is a weather app for Garmin watches; on watches set to Russian it is called «Ясно». It is a personal project of its developer, not an official Yandex app; the forecast comes from Yandex Weather. The developer is named on the app's page in the Connect IQ Store.</p>
 <p>The data described here is received and processed by the developer, not by Garmin. Garmin is not responsible for it, and Garmin's privacy policy does not cover it.</p>
 
 <h2>What the watch sends</h2>
-<p>Each time the forecast is updated (when you open the app, and in the background at the frequency you chose), the watch sends the app's server:</p>
+<p>Each time the forecast is updated (when you open the app or refresh the weather yourself and, while auto refresh is on, in the background at the frequency you chose), the watch sends the app's server:</p>
 <ul>
 <li>the selected place: the center of a cell of about 1 × 1 km that contains the chosen city or your GPS point. The watch does not send precise GPS coordinates;</li>
 <li>the watch language (Russian or English) and the watch model;</li>
@@ -82,7 +84,7 @@
 <li>The server keeps the forecast for a cell in memory so that it does not ask for the same thing again. This store is not linked to any address or install number.</li>
 <li>The IP address and the install number are used to limit how often requests are made. The server keeps them only in memory, together with counts of requests for the hour and the day and the cells asked about during the day. The install number is not kept as such, only as a keyed hash whose secret key is created anew every time the server starts. This data is never written to disk; it is lost when the server restarts, and old entries are pushed out by new ones.</li>
 <li>The letters of a search are used only to answer it: the list of places is kept on the server itself, and the letters are never passed on or written down.</li>
-<li>The server writes a technical log with the outcome of each request (the response code, its size, the times the parts of the forecast were received), a short tag that changes every day and on every restart, and summaries with request counts. Places, IP addresses, search letters and install numbers never go into the log. The log is two files of 4 MB each: new entries push out old ones. Its copies are part of the server's backups kept by the developer.</li>
+<li>The server writes a technical log with the outcomes of weather requests (the response code, its size, the times the parts of the forecast were received), a short tag that changes every day and on every restart, and summaries with request counts. Places, IP addresses, search letters and install numbers never go into the log. The log is two files of 4 MB each: new entries push out old ones. It is part of the server's backups, which the developer keeps: the nightly ones are encrypted and kept for up to a year (longer in the storage's snapshots); those made by hand before a server update are kept while they are needed to restore the server.</li>
 <li>The data is not sold and is not shared with anyone, except the center of the cell sent to Yandex Weather. The app has no ads and no third-party analytics.</li>
 </ul>
 
@@ -91,8 +93,10 @@
 
 <h2>Your choices</h2>
 <ul>
-<li>GPS is used only when the place is chosen by GPS. You can instead choose a city from the list or find it by name.</li>
-<li>Before the first GPS search the app tells you that the place will go to the weather server, accurate to about a kilometer.</li>
+<li>GPS turns on when you choose “My location” and, while it is chosen, each time you refresh the weather yourself, to update the point. It does not turn on when you open the app or in the background: the watch uses the last point it found. Instead of GPS you can choose a city from the list or find it by name.</li>
+<li>Before the first GPS search and, since version 1.1.1, before the first city search, the watch tells you what will go to the weather server. You can refuse: without your consent the watch does not send it.</li>
+<li>You can turn off sending in the background: menu → “Auto refresh” → “Off” (since version 1.1.2). The watch then contacts the server only while the app is open.</li>
+<li>You can delete the GPS point from the watch (since version 1.1.2): choose a city, then menu → “Location” → “Delete my location”. Choosing a city does not delete the point by itself.</li>
 <li>Deleting the app erases its data on the watch; a new installation gets a new number.</li>
 <li>The app has no accounts, and the log holds no places, addresses or numbers, so the server cannot find the data of a particular person. Apart from the in-memory entries, which are lost on restart, there is none.</li>
 </ul>
@@ -101,7 +105,7 @@
 <p>If the app starts handling data differently, this text will change before such a version is released, and the date at the top will show when. The address of this page will stay the same.</p>
 
 <h2>Contact</h2>
-<p>For questions about data, write to the email address shown on the app's page in the Connect IQ Store.</p>
+<p>For questions about data, write to the email address shown on the <a href="https://apps.garmin.com/apps/09d28eba-93ad-40e0-8a2e-5febb6b93b81">app's page</a> in the Connect IQ Store.</p>
 </section>
 </main>
 </body>
